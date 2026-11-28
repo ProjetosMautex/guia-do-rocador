@@ -1027,7 +1027,15 @@ export const MelhorRocadeiraCostal: React.FC = () => {
                 4. Manutenção e Peças do Eixo Flexível
               </h3>
               <p className="mb-3 text-xs sm:text-sm text-gray-700 leading-relaxed">
-                O cabo flexível interno é um item de desgaste natural com o passar dos anos; por isso, compre sempre de marcas com distribuição consolidada no Brasil (Husqvarna, Toyama, Vulcan e Garthen).
+                O cabo flexível interno é um item de desgaste natural com o passar dos anos; por isso, compre sempre de marcas com distribuição consolidada no Brasil (Husqvarna,{' '}
+                <a href="/rocadeira-toyama-e-boa" className="text-[#166534] font-semibold hover:underline">
+                  Toyama
+                </a>
+                ,{' '}
+                <a href="/rocadeira-vulcan-e-boa" className="text-[#166534] font-semibold hover:underline">
+                  Vulcan
+                </a>{' '}
+                e Garthen).
               </p>
               <p className="mb-0 text-xs sm:text-sm text-gray-700 leading-relaxed">
                 Verifique também se o tubo de alumínio segue a medida universal de 26 mm com eixo de 9 estrias (ou padrão M12 na Husqvarna), facilitando a compra de ponteiras e carretéis.

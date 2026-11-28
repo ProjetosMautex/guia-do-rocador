@@ -207,7 +207,11 @@ export const ComoRegularRocadeira: React.FC = () => {
                 4 Itens para Conferir Antes de Girar Qualquer Parafuso
               </h2>
               <p className="text-sm text-gray-600 m-0">
-                Mexer no carburador para compensar filtro sujo ou gasolina velha só mascara o defeito:
+                Mexer no carburador para compensar filtro sujo ou gasolina velha só mascara o defeito (se os giclês estiverem entupidos de borra, faça antes o passo a passo de{' '}
+                <a href="/como-limpar-o-carburador-da-rocadeira" className="text-[#166534] font-semibold hover:underline">
+                  como limpar o carburador da roçadeira
+                </a>
+                ):
               </p>
             </div>
           </div>

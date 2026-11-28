@@ -1013,6 +1013,48 @@ export const products: Record<string, Product> = {
     name: "Roçadeira Lateral A Gasolina Vulcan Trent Vr520h 52cc 2,5hp 2t",
     link: "https://meli.la/1J4Bmba",
     image: "Roçadeira Lateral A Gasolina Vulcan Trent Vr520h 52cc 2,5hp 2t.webp"
+  },
+
+  // --- Linha Roçadeiras Vulcan Trent (VR430S e VR620H) ---
+  "rocadeira-a-gasolina-vulcan-vr430s-2t-43cc-1-7hp": {
+    name: "Roçadeira A Gasolina Vulcan Vr430s 2t 43cc 1,7hp",
+    link: "https://meli.la/1u2cn1g",
+    image: "Roçadeira A Gasolina Vulcan Vr430s 2t 43cc 1,7hp.webp"
+  },
+  "Roçadeira A Gasolina Vulcan Vr430s 2t 43cc 1,7hp": {
+    name: "Roçadeira A Gasolina Vulcan Vr430s 2t 43cc 1,7hp",
+    link: "https://meli.la/1u2cn1g",
+    image: "Roçadeira A Gasolina Vulcan Vr430s 2t 43cc 1,7hp.webp"
+  },
+  "vulcan-vr430s": {
+    name: "Roçadeira A Gasolina Vulcan Vr430s 2t 43cc 1,7hp",
+    link: "https://meli.la/1u2cn1g",
+    image: "Roçadeira A Gasolina Vulcan Vr430s 2t 43cc 1,7hp.webp"
+  },
+  "rocadeira-profissional-vulcan-vr620h-a-gasolina-2t-3hp-62cc": {
+    name: "Roçadeira Profissional Vulcan Vr620h À Gasolina 2t 3hp 62cc",
+    link: "https://meli.la/2dJ7FuB",
+    image: "Roçadeira Profissional Vulcan Vr620h À Gasolina 2t 3hp 62cc.webp"
+  },
+  "Roçadeira Profissional Vulcan Vr620h À Gasolina 2t 3hp 62cc": {
+    name: "Roçadeira Profissional Vulcan Vr620h À Gasolina 2t 3hp 62cc",
+    link: "https://meli.la/2dJ7FuB",
+    image: "Roçadeira Profissional Vulcan Vr620h À Gasolina 2t 3hp 62cc.webp"
+  },
+  "vulcan-vr620h": {
+    name: "Roçadeira Profissional Vulcan Vr620h À Gasolina 2t 3hp 62cc",
+    link: "https://meli.la/2dJ7FuB",
+    image: "Roçadeira Profissional Vulcan Vr620h À Gasolina 2t 3hp 62cc.webp"
+  },
+  "rocadeira-husqvarna-143rs-alt": {
+    name: "Roçadeira Husqvarna 143rs",
+    link: "https://meli.la/1zsQJhz",
+    image: "Roçadeira Husqvarna 143rs.webp"
+  },
+  "Roçadeira Husqvarna 143rs": {
+    name: "Roçadeira Husqvarna 143rs",
+    link: "https://meli.la/1zsQJhz",
+    image: "Roçadeira Husqvarna 143rs.webp"
   }
 };
 

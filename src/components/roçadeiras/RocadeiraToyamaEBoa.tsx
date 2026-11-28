@@ -1015,7 +1015,11 @@ export const RocadeiraToyamaEBoa: React.FC = () => {
               <tbody className="divide-y divide-gray-100 text-sm">
                 <tr className="hover:bg-gray-50">
                   <td className="p-3.5 sm:p-4 font-bold text-gray-900">Cuidados esporádicos em quintais e chácaras</td>
-                  <td className="p-3.5 sm:p-4 font-bold text-[#166534]">Toyama TBC43H</td>
+                  <td className="p-3.5 sm:p-4 font-bold text-[#166534]">
+                    <a href="/rocadeira-toyama-tbc43h-e-boa" className="hover:underline">
+                      Toyama TBC43H
+                    </a>
+                  </td>
                   <td className="p-3.5 sm:p-4 text-gray-700">Ótimo custo-benefício com kit completo para uso não diário</td>
                 </tr>
                 <tr className="hover:bg-gray-50 bg-green-50/30">
@@ -1362,7 +1366,11 @@ export const RocadeiraToyamaEBoa: React.FC = () => {
               Alternativas às Roçadeiras Toyama: 3 Modelos que Se Destacam
             </h2>
             <p className="text-gray-700 text-sm sm:text-base mt-2 leading-relaxed">
-              Caso você busque uma máquina de eixo bipartido ainda mais leve e barata para levar no porta-malas, ou queira um motor de 52 cc com 2,5 HP declarados e partida assistida Easy Start, vale avaliar estas 3 concorrentes diretas:
+              Caso você busque uma máquina de eixo bipartido ainda mais leve e barata para levar no porta-malas, ou queira um motor de 52 cc com 2,5 HP declarados e partida assistida Easy Start (confira também nosso guia completo se a{' '}
+              <a href="/rocadeira-vulcan-e-boa" className="text-[#166534] font-semibold hover:underline">
+                roçadeira Vulcan é boa
+              </a>
+              ), vale avaliar estas 3 concorrentes diretas:
             </p>
           </div>
 

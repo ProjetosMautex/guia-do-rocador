@@ -449,8 +449,12 @@ export const ComoTemperarGasolinaParaRocadeira: React.FC = () => {
               </p>
               <p className="mb-0 text-gray-700 leading-relaxed text-base sm:text-lg">
                 O fator decisivo não é a octanagem alta, mas a idade da gasolina: combustível guardado há mais de 30 dias oxida, separa o etanol da gasolina e entope as agulhas internas, obrigando você a desmontar tudo para{' '}
+                <a href="/como-limpar-o-carburador-da-rocadeira" className="text-[#166534] font-semibold hover:underline">
+                  limpar o carburador da roçadeira
+                </a>{' '}
+                e depois{' '}
                 <a href="/como-regular-rocadeira" className="text-[#166534] font-semibold hover:underline">
-                  regular o carburador da roçadeira
+                  regular o carburador
                 </a>
                 .
               </p>

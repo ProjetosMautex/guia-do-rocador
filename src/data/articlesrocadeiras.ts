@@ -185,6 +185,24 @@ export const articles: Article[] = [
     url: "/como-evitar-acidentes-com-rocadeira",
     image: "/images/blog/como-evitar-acidentes-com-rocadeira.webp",
     excerpt: "Aprenda como evitar acidentes com roçadeira: veja o checklist de 6 passos antes da partida, os EPIs obrigatórios, o raio de 15m e como evitar o rebote."
+  },
+  {
+    title: "Roçadeira Vulcan é Boa? Vale a Pena? Veja os Melhores Modelos",
+    url: "/rocadeira-vulcan-e-boa",
+    image: "/images/blog/rocadeira-vulcan-e-boa.webp",
+    excerpt: "Dúvida se a roçadeira Vulcan é boa? Analisamos os modelos VR430S (43cc), VR520H (52cc) e VR620H (62cc), reputação no Reclame Aqui e 3 alternativas."
+  },
+  {
+    title: "Roçadeira Toyama TBC43H é Boa? Análise 2026",
+    url: "/rocadeira-toyama-tbc43h-e-boa",
+    image: "/images/blog/rocadeira-toyama-tbc43h-e-boa.webp",
+    excerpt: "Dúvida se a roçadeira Toyama TBC43H é boa? Confira nossa análise técnica do motor de 42,7cc e 1,7 HP, ficha técnica, opinião real e se vale a pena."
+  },
+  {
+    title: "Como Limpar o Carburador da Roçadeira Passo a Passo",
+    url: "/como-limpar-o-carburador-da-rocadeira",
+    image: "/images/blog/como-limpar-o-carburador-da-rocadeira.webp",
+    excerpt: "Seu motor falha ou morre ao acelerar? Aprenda como limpar o carburador da roçadeira passo a passo, a ordem das membranas e por que evitar WD-40."
   }
 ];
 
