@@ -147,7 +147,9 @@
  *    - Em fotos de produtos com fundo branco, use `object-contain mix-blend-multiply`.
  *    - Exclusivamente formato `.webp` (nunca `.png` ou `.jpg` em produção).
  *
- * 5. HIERARQUIA SEMÂNTICA E PALETA OFICIAL (ACESSIBILIDADE WCAG AAA):
+ * 5. HIERARQUIA SEMÂNTICA E PALETA OFICIAL (ACESSIBILIDADE WCAG AAA — PROIBIDO USAR LARANJA/AMARELO/AZUL COMO COR TEMA):
+ *    - ⚠️ REGRA CRÍTICA DE IDENTIDADE VISUAL: O design oficial do Guia do Roçador utiliza EXCLUSIVAMENTE a paleta VERDE (`#16A34A`, `#15803d`, `#166534`, `#4ade80`, `#F0FDF4`) combinada com fundo escuro `#1a1a1a` e fundo claro `#ffffff` / `bg-gray-50`.
+ *      JAMAIS use laranja/amarelo (`#FFB800`) em badges do Hero, títulos H1, bordas de seção, avatares ou links de autor, e JAMAIS use azul (`#0056b3`) em links internos! Sempre consulte outro artigo do site para manter 100% de consistência visual.
  *    - Apenas UM `<h1>` por página (dentro do Hero).
  *    - Respeite a ordem estrita de níveis: `<h1>` -> `<h2>` -> `<h3>` -> `<h4>`.
  *    - REGRAS OBRIGATÓRIAS DE CONTRASTE E CORES PARA ARTIGOS COMERCIAIS (APROVAÇÃO TOTAL NO AXE / LIGHTHOUSE):
@@ -267,6 +269,11 @@
  *        tabelas comparativas de especificações reais (cilindrada, furo, rosca, voltagem/Ah, torque),
  *        quadros "Quando Vale a Pena vs. Quando Evitar", critérios mecânicos de bancada e dicas reais de oficina.
  *    - ZERO KEYWORD STUFFING E REGRA DO ANO (ANO APENAS NO TÍTULO QUANDO NECESSÁRIO):
+ *      • ⚠️ REGRA OBRIGATÓRIA DE H1 E TITLE ÚNICOS (SEMPRE REESCREVER O H1 DO RASCUNHO):
+ *        Sempre crie um Título Principal (`<h1>`, `<title>` da página Astro e `title` do card em `src/data/articlesrocadeiras.ts`)
+ *        100% original e diferente do H1 enviado no rascunho (mantendo a palavra-chave principal de SEO), pois o H1 do rascunho
+ *        muitas vezes vem idêntico ao título de algum concorrente. (Esta regra aplica-se apenas ao título H1/title, não ao
+ *        aproveitamento informativo da introdução e do corpo do rascunho).
  *      • NUNCA empilhe variações exatas da mesma palavra-chave entre parênteses na introdução
  *        nem crie caixas de "Navegação Rápida" ou H2s repetindo a mesma palavra-chave 5 ou 6 vezes.
  *      • O ano atual (ex.: "em 2026") PODE ser colocado no Título Principal (H1 / title), se necessário,
@@ -285,8 +292,11 @@
  *        derrubar a nota 100 do Google PageSpeed / LCP / TBT.
  *
  * 10. PROTOCOLO OBRIGATÓRIO DE LINKAGEM INTERNA CONTEXTUAL (SOMENTE ENTRE ARTIGOS — SEM ALTERAR A HOME):
- *    - ANTES e DURANTE a redação de qualquer artigo novo, o assistente/IA DEVE ler `src/data/articlesrocadeiras.ts`
- *      para mapear todos os artigos já publicados no site.
+ *    - ⚠️ PROIBIDO CRIAR LINK INTERNO PARA PÁGINA QUE NÃO EXISTE (ZERO ERRO 404):
+ *      • ANTES de inserir qualquer `<a href="/...">`, o assistente/IA DEVE ler `src/data/articlesrocadeiras.ts` (e/ou `src/pages/`)
+ *        para conferir a lista exata de URLs que realmente existem no site.
+ *      • JAMAIS invente, deduza ou chute slugs de artigos que ainda não foram publicados (ex.: `/rocadeira-stihl-ou-husqvarna`),
+ *        pois isso gera erro 404 para o usuário e penaliza o rastreamento do Google. Todo `href` interno DEVE corresponder a um arquivo `.astro` real em `src/pages/`.
  *    - PASSO A — LINKS SAINDO DO ARTIGO NOVO (OBRIGATÓRIO 2 A 5 LINKS NATURAIS NO TEXTO):
  *      • Identifique palavras, expressões ou dúvidas que JÁ aparecem naturalmente dentro das frases do artigo
  *        (ex.: "óleo 2 tempos", "fio de nylon", "carretel", "lâmina", "carburador", "roçadeira a bateria", "desafogar")

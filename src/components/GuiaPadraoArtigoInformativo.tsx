@@ -137,15 +137,21 @@
  *      quando dentro de link com texto visível do autor (evita a falha `image-redundant-alt`).
  *    - Pipeline de imagens: converta sempre para `.webp` rodando `npm run optimize-images`.
  *
- * 5. PALETA OFICIAL DO GUIA DO ROÇADOR (WCAG AAA):
- *    - Verde Primário de Ação / Destaques: `#16A34A` (Verde Esmeralda)
- *    - Verde Hover nos Botões: `#15803d`
- *    - Verde de Alto Contraste para Textos/Notas: `#166534` (contraste superior a 8:1 AAA)
- *    - Badges e Selos Numéricos: `bg-[#16A34A] text-white font-black`
- *    - Badges Suaves: `bg-[#F0FDF4] border-[#16A34A]/30 text-[#166534]`
- *    - Fundo Escuro Nobre: `#1a1a1a` com realces em `#16A34A`
+ * 5. PALETA OFICIAL DO GUIA DO ROÇADOR (WCAG AAA) — PROIBIDO USAR LARANJA/AMARELO/AZUL COMO COR TEMA:
+ *    - ⚠️ REGRA CRÍTICA DE IDENTIDADE VISUAL: A cor oficial do Guia do Roçador é SEMPRE o VERDE (`#16A34A`, `#15803d`, `#166534`, `#4ade80`, `#F0FDF4`).
+ *      JAMAIS use laranja/amarelo (`#FFB800`) em badges do Hero, títulos H1, bordas de seção, avatares ou links de autor, e JAMAIS use azul (`#0056b3`) em links internos!
+ *      (O amarelo/âmbar `bg-amber-50 border-amber-500 text-amber-900` é exclusivo para caixas pontuais de Alerta de Perigo/Kickback).
+ *    - Verde Primário de Ação / Destaques no Escuro: `#16A34A` (Verde Esmeralda) e `#4ade80`
+ *    - Verde de Botões e Badge do Hero com Texto Branco: `bg-[#15803d] text-white` (Hover `#166534` — aprovado WCAG AA/AAA)
+ *    - Verde de Alto Contraste para Textos, Subtítulos e Links Internos em Fundo Claro: `text-[#166534]` (contraste superior a 7.1:1 AAA)
+ *    - Badge do Topo do Hero: `inline-block bg-[#15803d] text-white text-xs sm:text-sm font-black uppercase px-4 py-1.5 rounded-full mb-4 shadow-md tracking-wider`
+ *    - Título H1 no Hero: `text-3xl sm:text-5xl font-black uppercase tracking-tight text-white mb-6 leading-tight` com o gancho final em `<span className="text-[#16A34A]">` (ou `text-[#4ade80]`)
+ *    - Assinatura do Autor no Hero: `"Por"` + link `/author/[slug]/` com avatar circular `w-8 h-8 rounded-full border-2 border-[#16A34A]` + nome com `hover:text-[#4ade80]`
+ *    - Badges e Selos Numéricos de Passos: `bg-[#15803d] text-white font-black`
+ *    - Badges e Cards Suaves: `bg-[#F0FDF4] border-[#16A34A]/30 text-[#166534]`
+ *    - Fundo Escuro Nobre (Hero e Conclusão): `#1a1a1a` com barra superior `bg-gradient-to-r from-green-400 via-[#16A34A] to-green-600`
  *    - Box de Alerta de Segurança: `bg-amber-50 border-l-4 border-amber-500 text-amber-900`
- *    - Box de Dica do Especialista: `bg-green-50 border-l-4 border-[#16A34A] text-green-950`
+ *    - Box de Dica de Ouro do Especialista: `bg-green-50 border-l-4 border-[#16A34A] text-gray-800` com título `text-[#166534]` e ícone `bg-green-100 text-[#166534]`
  *
  * 6. REGRA ABSOLUTA DE FORMATAÇÃO DE TEXTO E ESPAÇAMENTO:
  *    - NUNCA coloque palavras, termos técnicos ou frases em negrito (<b> ou <strong>)
@@ -164,6 +170,11 @@
  *      • Vá direto ao sintoma real, à causa mecânica ou à resposta prática logo na primeira frase,
  *        como um mecânico ou operador explicando o conserto na bancada.
  *    - ZERO KEYWORD STUFFING, ZERO SUMÁRIOS REPETITIVOS E ZERO ANO FIXO NO TEXTO/CARD:
+ *      • ⚠️ REGRA OBRIGATÓRIA DE H1 E TITLE ÚNICOS (SEMPRE REESCREVER O H1 DO RASCUNHO):
+ *        Sempre crie um Título Principal (`<h1>`, `<title>` da página Astro e `title` do card em `src/data/articlesrocadeiras.ts`)
+ *        100% original e diferente do H1 enviado no rascunho (mantendo a palavra-chave principal de SEO), pois o H1 do rascunho
+ *        muitas vezes vem idêntico ao título de algum concorrente. (Esta regra vale apenas para o título H1/title, não impede
+ *        aproveitar os tópicos e informações da introdução e do rascunho).
  *      • NÃO empilhe variações exatas da palavra-chave na introdução (ex.: repetir "como regular roçadeira..."
  *        4 vezes seguidas entre parênteses) nem crie blocos de "Navegação Rápida" repetindo a mesma palavra-chave
  *        em cada item da lista.
@@ -186,8 +197,11 @@
  *        derruba a performance e o PageSpeed 100.
  *
  * 8. PROTOCOLO OBRIGATÓRIO DE LINKAGEM INTERNA CONTEXTUAL (SOMENTE ENTRE ARTIGOS — SEM ALTERAR A HOME):
- *    - ANTES e DURANTE a criação de qualquer artigo novo, leia `src/data/articlesrocadeiras.ts` para listar
- *      os artigos já existentes no site.
+ *    - ⚠️ PROIBIDO CRIAR LINK INTERNO PARA PÁGINA QUE NÃO EXISTE (ZERO ERRO 404):
+ *      • ANTES de inserir qualquer `<a href="/...">`, leia `src/data/articlesrocadeiras.ts` (e/ou `src/pages/`)
+ *        para conferir a lista exata de URLs que realmente existem no site.
+ *      • JAMAIS invente, deduza ou chute slugs de artigos que ainda não foram criados (ex.: `/rocadeira-stihl-ou-husqvarna`),
+ *        pois isso gera erro 404 para o leitor e prejudica o SEO. Todo `href` interno DEVE corresponder a um arquivo `.astro` real em `src/pages/`.
  *    - LINKS SAINDO DO ARTIGO NOVO (2 A 5 LINKS NATURAIS DENTRO DAS PALAVRAS DO TEXTO):
  *      • Procure palavras ou assuntos que JÁ aparecem no texto enviado para criação (ex.: "carburador",
  *        "afogador", "desafogar", "óleo 2 tempos", "fio de nylon", "carretel", "lâmina", "Stihl 220",

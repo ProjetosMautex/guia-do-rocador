@@ -177,7 +177,7 @@ export const ComoEvitarAcidentesComRocadeira: React.FC = () => {
             Saber como evitar acidentes com roçadeira exige transformar a vistoria mecânica e o uso de proteção individual em um ritual automático antes mesmo de puxar o cordão de partida.
           </p>
           <p className="mb-0 text-gray-700 leading-relaxed text-base sm:text-lg">
-            Abaixo, organizei o protocolo completo de segurança de campo: a tabela dos 4 perigos mecânicos fatais, os 6 passos de checagem pré-uso, a postura correta de varredura e os cuidados ao trocar ferramentas de corte.
+            Abaixo, organizei o protocolo completo de segurança de campo: a tabela dos 4 perigos mecânicos fatais, os 6 passos de checagem pré-uso, a postura correta de varredura explicada em nosso manual de <a href="/como-usar-rocadeira" className="text-[#16A34A] font-semibold hover:underline">como usar roçadeira</a> e os cuidados ao trocar ferramentas de corte.
           </p>
         </div>
 

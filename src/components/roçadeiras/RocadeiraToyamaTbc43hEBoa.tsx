@@ -510,7 +510,7 @@ export const RocadeiraToyamaTbc43hEBoa: React.FC = () => {
               </h4>
               <ul className="space-y-2 text-xs sm:text-sm text-red-800 list-disc list-inside leading-relaxed">
                 <li>Pertence à Série H (pede pausas de resfriamento; não é para uso industrial de 8h+).</li>
-                <li>Absorção de vibração é mais simples que a da irmã mais cara TBC43X-GII.</li>
+                <li>Absorção de vibração é mais simples que a da irmã mais cara <a href="/rocadeira-toyama-tbc43x-e-boa" className="text-red-900 font-semibold underline hover:text-red-950">Toyama TBC43X-GII</a>.</li>
                 <li>Exige precisão no preparo da mistura de óleo 2 tempos no dosador.</li>
               </ul>
             </div>
@@ -581,7 +581,11 @@ export const RocadeiraToyamaTbc43hEBoa: React.FC = () => {
             </h2>
             <div className="prose prose-lg text-gray-700 max-w-none">
               <p className="mb-5 text-gray-700 leading-relaxed text-base sm:text-lg">
-                Para não comprar uma máquina subdimensionada nem carregar peso extra sem necessidade, avalie sempre a relação entre cilindrada e área: motores entre 40 cc e 45 cc (como os 42,7 cc da TBC43H) são o padrão de ouro para chácaras de até 10.000 m² — veja a tabela completa em{' '}
+                Para não comprar uma máquina subdimensionada nem carregar peso extra sem necessidade, avalie sempre a relação entre cilindrada e área: motores entre 40 cc e 45 cc (como os 42,7 cc da TBC43H e da rival nacional que avaliamos no teste se a{' '}
+                <a href="/rocadeira-brudden-e-boa" className="text-[#166534] font-semibold hover:underline">
+                  roçadeira Brudden é boa
+                </a>
+                ) são o padrão de ouro para chácaras de até 10.000 m² — veja a tabela completa em{' '}
                 <a href="/qual-a-melhor-cilindrada-para-rocadeira" className="text-[#166534] font-semibold hover:underline">
                   qual a melhor cilindrada para roçadeira
                 </a>

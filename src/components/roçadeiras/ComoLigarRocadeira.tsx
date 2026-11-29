@@ -173,7 +173,7 @@ export const ComoLigarRocadeira: React.FC = () => {
             Quando você acerta a sequência do botão Stop, do bulbo primer e da alavanca do afogador, uma roçadeira a gasolina saudável pega em quatro ou cinco puxadas leves sem estourar a mola do retrátil.
           </p>
           <p className="mb-5 text-gray-700 leading-relaxed text-base sm:text-lg">
-            Neste guia direto, mostro a tabela comparativa entre partida a frio e partida a quente, o passo a passo exato para motores a combustão e os cuidados de acionamento nas máquinas elétricas e a bateria.
+            Neste guia direto, mostro a tabela comparativa entre partida a frio e partida a quente, o passo a passo exato para motores a combustão e os cuidados de acionamento nas máquinas elétricas e a bateria antes de colocar em prática a técnica completa de <a href="/como-usar-rocadeira" className="text-[#16A34A] font-semibold hover:underline">como usar roçadeira</a> no terreno.
           </p>
 
           <div className="w-full flex justify-center my-8">

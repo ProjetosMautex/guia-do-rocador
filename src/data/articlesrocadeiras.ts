@@ -203,6 +203,30 @@ export const articles: Article[] = [
     url: "/como-limpar-o-carburador-da-rocadeira",
     image: "/images/blog/como-limpar-o-carburador-da-rocadeira.webp",
     excerpt: "Seu motor falha ou morre ao acelerar? Aprenda como limpar o carburador da roçadeira passo a passo, a ordem das membranas e por que evitar WD-40."
+  },
+  {
+    title: "Roçadeira Brudden é Boa? Análise Completa",
+    url: "/rocadeira-brudden-e-boa",
+    image: "/images/blog/rocadeira-brudden-e-boa.webp",
+    excerpt: "Dúvida se a roçadeira Brudden é boa? Analisamos os modelos K-430 (42,7cc) e Multifuncional BMU-260 G2 (4 em 1), o suporte do Grupo Jacto e se vale a pena."
+  },
+  {
+    title: "Como Usar Roçadeira: Guia Completo e Seguro",
+    url: "/como-usar-rocadeira",
+    image: "/images/blog/como-usar-rocadeira.webp",
+    excerpt: "Aprenda como usar roçadeira com segurança e sem cansaço: ajuste do cinto a 10 cm do solo, postura correta, varredura da direita para a esquerda e manutenção."
+  },
+  {
+    title: "Roçadeira Toyama TBC43X é Boa? Vale a Pena em 2026",
+    url: "/rocadeira-toyama-tbc43x-e-boa",
+    image: "/images/blog/rocadeira-toyama-tbc43x-e-boa.webp",
+    excerpt: "A roçadeira Toyama TBC43X é boa? Analisamos o motor de 42,7cc e 1,7 HP, o tubo antivibração de 28mm da Série X, prós, contras e se vale o investimento."
+  },
+  {
+    title: "Qual a Melhor Gasolina para Roçadeira: Comum, Aditivada ou Premium?",
+    url: "/qual-a-melhor-gasolina-para-rocadeira",
+    image: "/images/blog/qual-a-melhor-gasolina-para-rocadeira.webp",
+    excerpt: "Dúvida sobre qual a melhor gasolina para roçadeira? Veja por que a aditivada pode criar borra com óleo 2T, o mito das 98 octanas e o prazo de validade."
   }
 ];
 

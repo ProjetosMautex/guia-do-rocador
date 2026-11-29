@@ -180,7 +180,7 @@ export const ComoTemperarGasolinaParaRocadeira: React.FC = () => {
             O grande problema no campo acontece quando o operador mede o óleo na tampinha do frasco no olho ou confunde a tabela de 50:1 (20 ml por litro) com a de 25:1 (40 ml por litro).
           </p>
           <p className="mb-0 text-gray-700 leading-relaxed text-base sm:text-lg">
-            A seguir, você confere a tabela pronta de diluição de 250 ml a 5 litros, a diferença entre óleo mineral e semissintético e o passo a passo de bancada para preparar a emulsão sem erro.
+            A seguir, você confere a tabela pronta de diluição de 250 ml a 5 litros, a diferença entre óleo mineral e semissintético (além de conferir antes <a href="/qual-a-melhor-gasolina-para-rocadeira" className="text-[#166534] font-semibold hover:underline">qual a melhor gasolina para roçadeira</a> entre comum e aditivada) e o passo a passo de bancada para preparar a emulsão sem erro.
           </p>
         </div>
 

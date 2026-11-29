@@ -1,0 +1,42 @@
+---
+import { Header } from '../components/Header';
+import { RocadeiraBruddenEBoa } from '../components/roçadeiras/RocadeiraBruddenEBoa';
+import { Footer } from '../components/Footer';
+import { CookieConsent } from '../components/CookieConsent';
+import { ExitIntentPopuprocadeira as ExitIntentPopup } from '../components/roçadeiras/ExitIntentPopuprocadeira';
+import '../styles/global.css';
+
+const title = "Roçadeira Brudden é Boa? Análise Completa | Guia do Roçador";
+const description = "Roçadeira Brudden é boa? Analisamos os modelos K-430 (42,7cc) e Multifuncional BMU-260 G2 (4 em 1), história no Grupo Jacto, durabilidade e assistência.";
+const canonicalUrl = "https://guiadorocador.com.br/rocadeira-brudden-e-boa";
+const ogImage = "/images/blog/rocadeira-brudden-e-boa.webp";
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalUrl} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:type" content="article" />
+  </head>
+  <body class="bg-gray-50 flex flex-col min-h-screen m-0 w-full antialiased text-[#1a1a1a]">
+    <Header client:load />
+
+    <main class="flex-grow">
+      <RocadeiraBruddenEBoa client:idle />
+    </main>
+
+    <Footer />
+
+    <CookieConsent client:load />
+    <ExitIntentPopup client:load />
+  </body>
+</html>

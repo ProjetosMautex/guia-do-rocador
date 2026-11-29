@@ -1055,6 +1055,38 @@ export const products: Record<string, Product> = {
     name: "Roçadeira Husqvarna 143rs",
     link: "https://meli.la/1zsQJhz",
     image: "Roçadeira Husqvarna 143rs.webp"
+  },
+
+  // --- Linha Roçadeiras Brudden (K430 e BMU-260 G2) ---
+  "rocadeira-a-gasolina-brudden-k430-42-7cc-1-7hp-2t": {
+    name: "Roçadeira a Gasolina Brudden K430 42,7cc 1,7hp 2T",
+    link: "https://meli.la/1i95zNJ",
+    image: "Roçadeira a Gasolina Brudden K430 42,7cc 1,7hp 2T.webp"
+  },
+  "Roçadeira a Gasolina Brudden K430 42,7cc 1,7hp 2T": {
+    name: "Roçadeira a Gasolina Brudden K430 42,7cc 1,7hp 2T",
+    link: "https://meli.la/1i95zNJ",
+    image: "Roçadeira a Gasolina Brudden K430 42,7cc 1,7hp 2T.webp"
+  },
+  "brudden-k430": {
+    name: "Roçadeira a Gasolina Brudden K430 42,7cc 1,7hp 2T",
+    link: "https://meli.la/1i95zNJ",
+    image: "Roçadeira a Gasolina Brudden K430 42,7cc 1,7hp 2T.webp"
+  },
+  "multifuncional-rocadeira-motossera-26cc-bmu-260-g2-bruden": {
+    name: "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden",
+    link: "https://meli.la/2QSif99",
+    image: "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden.webp"
+  },
+  "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden": {
+    name: "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden",
+    link: "https://meli.la/2QSif99",
+    image: "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden.webp"
+  },
+  "brudden-bmu-260-g2": {
+    name: "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden",
+    link: "https://meli.la/2QSif99",
+    image: "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden.webp"
   }
 };
 

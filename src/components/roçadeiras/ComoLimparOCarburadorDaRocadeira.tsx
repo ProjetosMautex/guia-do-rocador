@@ -173,7 +173,7 @@ export const ComoLimparOCarburadorDaRocadeira: React.FC = () => {
             Quando a roçadeira pega na partida mas morre no exato segundo em que você aperta o gatilho do acelerador, em 90% das vezes o culpado é o verniz de gasolina velha entupindo as galerias microscópicas do carburador.
           </p>
           <p className="mb-5 text-gray-700 leading-relaxed text-base sm:text-lg">
-            Basta o equipamento ficar guardado duas ou três semanas com mistura no tanque para a gasolina evaporar e deixar uma borra pegajosa de óleo 2 tempos colada na peneirinha interna e na agulha do diafragma.
+            Basta o equipamento ficar guardado duas ou três semanas com mistura no tanque (ou com combustível aditivado incompatível, como explicamos no guia sobre <a href="/qual-a-melhor-gasolina-para-rocadeira" className="text-[#166534] font-semibold hover:underline">qual a melhor gasolina para roçadeira</a>) para a gasolina evaporar e deixar uma borra pegajosa de óleo 2 tempos colada na peneirinha interna e na agulha do diafragma.
           </p>
           <p className="mb-5 text-gray-700 leading-relaxed text-base sm:text-lg">
             Aprender como limpar o carburador da roçadeira na sua própria bancada economiza o valor de uma peça nova e devolve a resposta imediata do motor em menos de 30 minutos.

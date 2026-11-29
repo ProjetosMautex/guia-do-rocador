@@ -1024,7 +1024,11 @@ export const RocadeiraToyamaEBoa: React.FC = () => {
                 </tr>
                 <tr className="hover:bg-gray-50 bg-green-50/30">
                   <td className="p-3.5 sm:p-4 font-bold text-gray-900">Trabalhos de corte rotineiros e semanais</td>
-                  <td className="p-3.5 sm:p-4 font-bold text-[#166534]">Toyama TBC43X-GII</td>
+                  <td className="p-3.5 sm:p-4 font-bold text-[#166534]">
+                    <a href="/rocadeira-toyama-tbc43x-e-boa" className="hover:underline">
+                      Toyama TBC43X-GII
+                    </a>
+                  </td>
                   <td className="p-3.5 sm:p-4 text-gray-700">Conforto antivibração, filtro duplo e baixo consumo em 42,7 cc</td>
                 </tr>
                 <tr className="hover:bg-gray-50">
