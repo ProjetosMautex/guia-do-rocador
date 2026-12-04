@@ -227,6 +227,36 @@ export const articles: Article[] = [
     url: "/qual-a-melhor-gasolina-para-rocadeira",
     image: "/images/blog/qual-a-melhor-gasolina-para-rocadeira.webp",
     excerpt: "Dúvida sobre qual a melhor gasolina para roçadeira? Veja por que a aditivada pode criar borra com óleo 2T, o mito das 98 octanas e o prazo de validade."
+  },
+  {
+    title: "Roçadeira Tekna é Boa? Análise de 5 Modelos e Custo-Benefício",
+    url: "/rocadeira-tekna-e-boa",
+    image: "/images/blog/rocadeira-tekna-e-boa.webp",
+    excerpt: "Roçadeira Tekna é boa? Avaliamos os 5 principais modelos (RL430XS, BC1250SS, RL520AC-G2, RL520XS e MF260AC-G2), peças da Nordtech e reputação no Reclame Aqui."
+  },
+  {
+    title: "Qual a Melhor Roçadeira: 2 Tempos ou 4 Tempos?",
+    url: "/qual-a-melhor-rocadeira-2-tempos-ou-4-tempos",
+    image: "/images/blog/qual-a-melhor-rocadeira-2-tempos-ou-4-tempos.webp",
+    excerpt: "Dúvida sobre qual a melhor roçadeira 2 tempos ou 4 tempos? Compare abastecimento, consumo de gasolina, operação em barrancos, manutenção e escolha por terreno."
+  },
+  {
+    title: "Roçadeira Branco é Boa? BR 52 A vs. BR 52 C na Prática",
+    url: "/rocadeira-branco-e-boa",
+    image: "/images/blog/rocadeira-branco-e-boa.webp",
+    excerpt: "Roçadeira Branco é boa? Comparamos a BR 52 A (haste inteiriça e carburador Walbro) e a BR 52 C (haste bipartida), pós-venda e mais de 800 assistências."
+  },
+  {
+    title: "Como Guardar Roçadeira a Gasolina: Posição Certa e Cuidados no Galpão",
+    url: "/como-guardar-rocadeira-a-gasolina",
+    image: "/images/blog/como-guardar-rocadeira-a-gasolina.webp",
+    excerpt: "Aprenda como guardar roçadeira a gasolina corretamente: por que deixar o motor sempre para cima, drenagem do carburador, limpeza das aletas e lubrificação."
+  },
+  {
+    title: "Roçadeira Garthen é Boa? Análise da CG-450, CG-550, GRE-2000 e Costal",
+    url: "/rocadeira-garthen-e-boa",
+    image: "/images/blog/rocadeira-garthen-e-boa.webp",
+    excerpt: "Roçadeira Garthen é boa? Comparamos CG-450 vs. CG-550, a elétrica GRE-2000 e a costal RC-4500, reputação no Reclame Aqui e suporte do Grupo GMEG."
   }
 ];
 

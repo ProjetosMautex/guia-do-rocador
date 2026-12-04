@@ -499,7 +499,11 @@ export const QualAMelhorGasolinaParaRocadeira: React.FC = () => {
             Roçadeira 4 Tempos Usa Gasolina Misturada com Óleo?
           </h3>
           <p className="mb-0 text-gray-700 leading-relaxed text-base sm:text-lg">
-            Jamais misture óleo 2T na gasolina de uma roçadeira 4 tempos: nesses motores (como na linha Honda 4T), a gasolina comum entra 100% pura no tanque de combustível, enquanto a lubrificação é feita por óleo automotivo/4T específico armazenado separadamente no cárter do motor.
+            Jamais misture óleo 2T na gasolina de uma roçadeira 4 tempos: nesses motores (como na linha Honda 4T que comparamos no guia sobre{' '}
+            <a href="/qual-a-melhor-rocadeira-2-tempos-ou-4-tempos" className="text-[#166534] font-semibold hover:underline">
+              qual a melhor roçadeira 2 tempos ou 4 tempos
+            </a>
+            ), a gasolina comum entra 100% pura no tanque de combustível, enquanto a lubrificação é feita por óleo automotivo/4T específico armazenado separadamente no cárter do motor.
           </p>
         </section>
 
@@ -530,7 +534,11 @@ export const QualAMelhorGasolinaParaRocadeira: React.FC = () => {
                 2. O Que Fazer com a Gasolina Velha e Como Guardar a Roçadeira
               </h3>
               <p className="text-sm sm:text-base text-gray-700 leading-relaxed m-0">
-                Nunca despeje gasolina vencida na terra, no ralo ou no tanque do seu carro (pois o óleo 2T contamina os bicos injetores e a sonda lambda automotiva): entregue o resíduo em um posto de combustível ou oficina com coleta de óleo. Se a roçadeira for ficar parada por mais de 15 dias, esvazie o tanque e ligue o motor em marcha lenta até consumir toda a gasolina do carburador e apagar sozinho.
+                Nunca despeje gasolina vencida na terra, no ralo ou no tanque do seu carro (pois o óleo 2T contamina os bicos injetores e a sonda lambda automotiva): entregue o resíduo em um posto de combustível ou oficina com coleta de óleo. Se a roçadeira for ficar parada por mais de 15 dias, esvazie o tanque e ligue o motor em marcha lenta até consumir toda a gasolina do carburador e apagar sozinho — veja todos os detalhes no tutorial de{' '}
+                <a href="/como-guardar-rocadeira-a-gasolina" className="text-[#166534] font-semibold hover:underline">
+                  como guardar roçadeira a gasolina
+                </a>
+                .
               </p>
             </div>
           </div>

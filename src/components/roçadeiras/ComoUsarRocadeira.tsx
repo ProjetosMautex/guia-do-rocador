@@ -687,7 +687,11 @@ export const ComoUsarRocadeira: React.FC = () => {
               <a href="/qual-a-melhor-graxa-para-rocadeira" className="text-[#166534] font-semibold hover:underline">
                 qual a melhor graxa para roçadeira
               </a>
-              , além de armazenar o equipamento pendurado na vertical em local seco e ventilado.
+              , além de seguir o protocolo correto de{' '}
+              <a href="/como-guardar-rocadeira-a-gasolina" className="text-[#166534] font-semibold hover:underline">
+                como guardar roçadeira a gasolina
+              </a>{' '}
+              pendurada na vertical em local seco e ventilado.
             </p>
           </div>
         </section>

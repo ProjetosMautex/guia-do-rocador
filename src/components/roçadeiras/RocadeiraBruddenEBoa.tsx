@@ -796,6 +796,14 @@ export const RocadeiraBruddenEBoa: React.FC = () => {
                 ) e se a{' '}
                 <a href="/rocadeira-vulcan-e-boa" className="text-[#166534] font-semibold hover:underline">
                   roçadeira Vulcan é boa
+                </a>{' '}
+                ou se a{' '}
+                <a href="/rocadeira-tekna-e-boa" className="text-[#166534] font-semibold hover:underline">
+                  roçadeira Tekna é boa
+                </a>{' '}
+                e se a{' '}
+                <a href="/rocadeira-branco-e-boa" className="text-[#166534] font-semibold hover:underline">
+                  roçadeira Branco é boa
                 </a>
                 —, compare o posicionamento técnico de cada marca na tabela abaixo:
               </p>

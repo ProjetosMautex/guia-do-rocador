@@ -932,9 +932,13 @@ export const RocadeiraVulcanEBoa: React.FC = () => {
             </h2>
             <div className="prose prose-lg text-gray-700 max-w-none mt-3">
               <p className="mb-4 text-gray-700 leading-relaxed text-base sm:text-lg">
-                As roçadeiras Vulcan são investimentos certeiros para quem busca torque bruto e peças baratas, mas comparar sua proposta com concorrentes de outros segmentos (como analisamos também no guia se a{' '}
+                As roçadeiras Vulcan são investimentos certeiros para quem busca torque bruto e peças baratas, mas comparar sua proposta com concorrentes de outros segmentos (como analisamos também nos guias se a{' '}
                 <a href="/rocadeira-brudden-e-boa" className="text-[#166534] font-semibold hover:underline">
                   roçadeira Brudden é boa
+                </a>{' '}
+                e se a{' '}
+                <a href="/rocadeira-tekna-e-boa" className="text-[#166534] font-semibold hover:underline">
+                  roçadeira Tekna é boa
                 </a>
                 ) ajuda a tomar uma decisão 100% segura.
               </p>

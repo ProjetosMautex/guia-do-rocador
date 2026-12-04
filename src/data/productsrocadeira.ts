@@ -1087,6 +1087,122 @@ export const products: Record<string, Product> = {
     name: "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden",
     link: "https://meli.la/2QSif99",
     image: "Multifuncional Roçadeira Motossera 26cc Bmu-260 G2 Bruden.webp"
+  },
+
+  // --- Linha Roçadeiras Tekna (RL520AC-G2, RL520XS, MF260AC-G2 e alias BC1250SS) ---
+  "rocadeira-tekna-rl520ac-g2": {
+    name: "Roçadeira Tekna RL520AC-G2",
+    link: "https://meli.la/2LZibWa",
+    image: "Roçadeira Tekna RL520AC-G2.webp"
+  },
+  "Roçadeira Tekna RL520AC-G2": {
+    name: "Roçadeira Tekna RL520AC-G2",
+    link: "https://meli.la/2LZibWa",
+    image: "Roçadeira Tekna RL520AC-G2.webp"
+  },
+  "tekna-rl520ac-g2": {
+    name: "Roçadeira Tekna RL520AC-G2",
+    link: "https://meli.la/2LZibWa",
+    image: "Roçadeira Tekna RL520AC-G2.webp"
+  },
+  "rocadeira-tekna-rl520xs-2t-gasolina-51cc-oculos-oleo200ml": {
+    name: "Roçadeira Tekna Rl520xs 2t Gasolina 51cc +óculos, Óleo200ml",
+    link: "https://meli.la/1Z83eQ4",
+    image: "Roçadeira Tekna Rl520xs 2t Gasolina 51cc +óculos, Óleo200ml.webp"
+  },
+  "Roçadeira Tekna Rl520xs 2t Gasolina 51cc +óculos, Óleo200ml": {
+    name: "Roçadeira Tekna Rl520xs 2t Gasolina 51cc +óculos, Óleo200ml",
+    link: "https://meli.la/1Z83eQ4",
+    image: "Roçadeira Tekna Rl520xs 2t Gasolina 51cc +óculos, Óleo200ml.webp"
+  },
+  "tekna-rl520xs": {
+    name: "Roçadeira Tekna Rl520xs 2t Gasolina 51cc +óculos, Óleo200ml",
+    link: "https://meli.la/1Z83eQ4",
+    image: "Roçadeira Tekna Rl520xs 2t Gasolina 51cc +óculos, Óleo200ml.webp"
+  },
+  "rocadeira-tekna-mf260ac-g2": {
+    name: "Roçadeira Tekna MF260AC-G2",
+    link: "https://meli.la/1uZ9afx",
+    image: "Roçadeira Tekna MF260AC-G2.webp"
+  },
+  "Roçadeira Tekna MF260AC-G2": {
+    name: "Roçadeira Tekna MF260AC-G2",
+    link: "https://meli.la/1uZ9afx",
+    image: "Roçadeira Tekna MF260AC-G2.webp"
+  },
+  "tekna-mf260ac-g2": {
+    name: "Roçadeira Tekna MF260AC-G2",
+    link: "https://meli.la/1uZ9afx",
+    image: "Roçadeira Tekna MF260AC-G2.webp"
+  },
+  "tekna-bc1250ss": {
+    name: "Roçadeira Elétrica Tekna Bc1250ss",
+    link: "https://meli.la/1uHxYGB",
+    image: "Roçadeira Elétrica Tekna Bc1250ss.webp"
+  },
+
+  // --- Linha Roçadeiras Branco (BR 52A e BR 52C) ---
+  "rocadeira-51-7cc-br-52a-branco": {
+    name: "Roçadeira 51,7cc Br-52a Branco",
+    link: "https://meli.la/2UCYybg",
+    image: "Roçadeira 51,7cc Br-52a Branco.webp"
+  },
+  "Roçadeira 51,7cc Br-52a Branco": {
+    name: "Roçadeira 51,7cc Br-52a Branco",
+    link: "https://meli.la/2UCYybg",
+    image: "Roçadeira 51,7cc Br-52a Branco.webp"
+  },
+  "branco-br-52a": {
+    name: "Roçadeira 51,7cc Br-52a Branco",
+    link: "https://meli.la/2UCYybg",
+    image: "Roçadeira 51,7cc Br-52a Branco.webp"
+  },
+  "rocadeira-a-gasolina-branco-br-52c-51-7cc-bi-partida": {
+    name: "Roçadeira A Gasolina Branco Br-52c 51,7cc Bi-partida",
+    link: "https://meli.la/2n8dyC8",
+    image: "Roçadeira A Gasolina Branco Br-52c 51,7cc Bi-partida.webp"
+  },
+  "Roçadeira A Gasolina Branco Br-52c 51,7cc Bi-partida": {
+    name: "Roçadeira A Gasolina Branco Br-52c 51,7cc Bi-partida",
+    link: "https://meli.la/2n8dyC8",
+    image: "Roçadeira A Gasolina Branco Br-52c 51,7cc Bi-partida.webp"
+  },
+  "branco-br-52c": {
+    name: "Roçadeira A Gasolina Branco Br-52c 51,7cc Bi-partida",
+    link: "https://meli.la/2n8dyC8",
+    image: "Roçadeira A Gasolina Branco Br-52c 51,7cc Bi-partida.webp"
+  },
+
+  // --- Linha Roçadeiras Garthen (CG-450 e CG-550) ---
+  "rocadeira-lateral-a-gasolina-garthen-cg-450-1-7-hp-42-7-cc": {
+    name: "Roçadeira Lateral A Gasolina Garthen Cg-450, 1,7 Hp, 42.7 Cc",
+    link: "https://meli.la/256mTc9",
+    image: "Roçadeira Lateral A Gasolina Garthen Cg-450, 1,7 Hp, 42.7 Cc.webp"
+  },
+  "Roçadeira Lateral A Gasolina Garthen Cg-450, 1,7 Hp, 42.7 Cc": {
+    name: "Roçadeira Lateral A Gasolina Garthen Cg-450, 1,7 Hp, 42.7 Cc",
+    link: "https://meli.la/256mTc9",
+    image: "Roçadeira Lateral A Gasolina Garthen Cg-450, 1,7 Hp, 42.7 Cc.webp"
+  },
+  "garthen-cg-450": {
+    name: "Roçadeira Lateral A Gasolina Garthen Cg-450, 1,7 Hp, 42.7 Cc",
+    link: "https://meli.la/256mTc9",
+    image: "Roçadeira Lateral A Gasolina Garthen Cg-450, 1,7 Hp, 42.7 Cc.webp"
+  },
+  "rocadeira-51-7cc-1-9hp-cg-550-garthen": {
+    name: "Roçadeira 51,7cc 1.9hp CG-550 Garthen",
+    link: "https://meli.la/1VE2Ut4",
+    image: "Roçadeira 51,7cc 1.9hp CG-550 Garthen.webp"
+  },
+  "Roçadeira 51,7cc 1.9hp CG-550 Garthen": {
+    name: "Roçadeira 51,7cc 1.9hp CG-550 Garthen",
+    link: "https://meli.la/1VE2Ut4",
+    image: "Roçadeira 51,7cc 1.9hp CG-550 Garthen.webp"
+  },
+  "garthen-cg-550": {
+    name: "Roçadeira 51,7cc 1.9hp CG-550 Garthen",
+    link: "https://meli.la/1VE2Ut4",
+    image: "Roçadeira 51,7cc 1.9hp CG-550 Garthen.webp"
   }
 };
 

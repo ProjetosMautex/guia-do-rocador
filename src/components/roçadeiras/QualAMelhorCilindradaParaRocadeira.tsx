@@ -176,6 +176,10 @@ export const QualAMelhorCilindradaParaRocadeira: React.FC = () => {
             Caso você já queira comparar os modelos completos de cada faixa de potência aprovados em campo, veja também nosso ranking principal da{' '}
             <a href="/melhor-rocadeira" className="text-[#166534] font-semibold hover:underline">
               melhor roçadeira
+            </a>{' '}
+            ou descubra{' '}
+            <a href="/qual-a-melhor-rocadeira-2-tempos-ou-4-tempos" className="text-[#166534] font-semibold hover:underline">
+              qual a melhor roçadeira 2 tempos ou 4 tempos
             </a>
             .
           </p>

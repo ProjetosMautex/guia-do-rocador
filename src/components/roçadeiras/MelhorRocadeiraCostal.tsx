@@ -1212,7 +1212,11 @@ export const MelhorRocadeiraCostal: React.FC = () => {
                 Para quem tira o sustento da roçada diária em cafezais, taludes de rodovias e propriedades montanhosas, a Husqvarna 541RB vale cada centavo pelo conforto lombar e pela resistência mecânica incomparável.
               </p>
               <p className="mb-4 leading-relaxed">
-                Já se você quer o melhor equilíbrio entre potência e preço para manter seu sítio ou chácara, a Toyama TBC43BX Costal entrega peças baratas em qualquer cidade, enquanto a Vulcan Trent VRC430 brilha na versatilidade com implementos e a Garthen RC-4500 resolve a limpeza rural com economia e tanque por gravidade.
+                Já se você quer o melhor equilíbrio entre potência e preço para manter seu sítio ou chácara, a Toyama TBC43BX Costal entrega peças baratas em qualquer cidade, enquanto a Vulcan Trent VRC430 brilha na versatilidade com implementos e a{' '}
+                <a href="/rocadeira-garthen-e-boa" className="text-[#4ade80] font-semibold hover:underline">
+                  Garthen RC-4500 (veja se a roçadeira Garthen é boa)
+                </a>{' '}
+                resolve a limpeza rural com economia e tanque por gravidade.
               </p>
               <p className="mb-0 leading-relaxed">
                 Escolha o modelo compatível com a sua jornada, mantenha o eixo flexível sempre engraxado e trabalhe com segurança máxima nas encostas!
